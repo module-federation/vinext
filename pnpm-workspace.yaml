@@ -3,4 +3,4 @@ packages:
   - "apps/*"
 
 catalog:
-  "@module-federation/vite": 1.20.7
+  "@module-federation/vite": 1.25.2
